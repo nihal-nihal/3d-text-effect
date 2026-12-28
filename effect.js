@@ -23,12 +23,12 @@ function pan(event,x,y){
   tilt.x=clamp((x-190)/150,-1,1);tilt.y=clamp((y-250)/180,-1,1);
 }
 // Draw actual variable glyphs in the DOM, above the instrument readout.
-const face=new FontFace('TiltWarp','url(./TiltWarp.ttf)');
+const face=new FontFace('TiltPrism','url(./TiltPrism.ttf)');
 document.fonts.add(face);face.load();
 const word=document.createElement('div');
 word.textContent='3D';
 Object.assign(word.style,{position:'absolute',left:'50%',top:'48%',pointerEvents:'none',
-  transform:'translate(-50%,-50%)',fontFamily:'TiltWarp,system-ui',color:'transparent',webkitTextStroke:'2px #ffce33',filter:'drop-shadow(0 0 5px #ffbd2138)',
+  transform:'translate(-50%,-50%)',fontFamily:'TiltPrism,system-ui',color:'#ffcf36',filter:'drop-shadow(0 0 5px #ffbd2138)',
   letterSpacing:'-.055em',lineHeight:'1.1',userSelect:'none'});
 canvas.parentElement.append(word);
 new ResizeObserver(()=>{

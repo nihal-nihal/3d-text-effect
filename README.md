@@ -16,4 +16,4 @@ Use the HTTPS demo on mobile for device sensors where supported. Touch and mouse
 - `effect.js` contains the drawing and simulation.
 - `input.js` handles resizing, animation timing and input.
 
-Tilt Warp is by The Tilt Project Authors, distributed under the [SIL Open Font License](OFL.txt).
+Tilt Prism is by The Tilt Project Authors, distributed under the [SIL Open Font License](OFL.txt).
