@@ -2,7 +2,7 @@
 
 [Try it on your phone](https://nihal-nihal.github.io/3d-text-effect/)
 
-Tilt Warp responds along two variable font axes to device orientation or direct manipulation.
+A gold outline rotates on two variable font axes in response to motion or touch.
 
 **Gesture** — Enable tilt or drag to rotate the letters. Use the circular arrow to reset.
 

@@ -26,9 +26,9 @@ function pan(event,x,y){
 const face=new FontFace('TiltWarp','url(./TiltWarp.ttf)');
 document.fonts.add(face);face.load();
 const word=document.createElement('div');
-word.textContent='Tilt';
+word.textContent='3D';
 Object.assign(word.style,{position:'absolute',left:'50%',top:'48%',pointerEvents:'none',
-  transform:'translate(-50%,-50%)',fontFamily:'TiltWarp,system-ui',color:'#253ee4',
+  transform:'translate(-50%,-50%)',fontFamily:'TiltWarp,system-ui',color:'transparent',webkitTextStroke:'2px #ffce33',filter:'drop-shadow(0 0 5px #ffbd2138)',
   letterSpacing:'-.055em',lineHeight:'1.1',userSelect:'none'});
 canvas.parentElement.append(word);
 new ResizeObserver(()=>{
@@ -38,10 +38,7 @@ let x=0,y=0;
 run(380,500,(dt)=>{
   x=mix(x,tilt.x,1-exp(-12*dt));y=mix(y,tilt.y,1-exp(-12*dt));
   word.style.fontVariationSettings='"XROT" '+round(y*45)+', "YROT" '+round(-x*45);
-  word.style.textShadow=(-x*6)+'px '+(-y*6)+'px 0 #a3b5ff';
-  for(let i=0;i<2;i++){
-    const cx=i?275:105,v=i?x:y;
-    text((i?'YROT   ':'XROT   ')+round((i?-1:1)*v*45)+'°',cx,420,13,'#434348');
-    box(cx-66,446,132,3,1,'#d8d8d5');dot(cx+v*62,447,7,'#253ee4');
+  for(let i=0;i<100;i++){
+    dot((i*131)%380,(i*i*113)%500,.65,'#ffc34545');
   }
 },pan);
