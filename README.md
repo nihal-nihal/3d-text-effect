@@ -17,3 +17,7 @@ Use the HTTPS demo on mobile for device sensors where supported. Touch and mouse
 - `input.js` handles resizing, animation timing and input.
 
 Tilt Prism is by The Tilt Project Authors, distributed under the [SIL Open Font License](OFL.txt).
+
+## Preview
+
+[Watch the demo](./demo.mp4)
